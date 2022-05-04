@@ -4,6 +4,7 @@
 2. Install server and client binaries https://docs.docker.com/engine/install/binaries/#install-server-and-client-binaries-on-windows and follow the steps from there:
         a. download the latest docker engine version from  https://download.docker.com/win/static/stable/x86_64
         b. run in PowerShell (as admin):
+> > > dd
             i. >Expand-Archive /path/to/<FILE>.zip -DestinationPath $Env:ProgramFiles
            ii. >&$Env:ProgramFiles\Docker\dockerd --register-service
           iii. >Start-Service docker
