@@ -1,4 +1,4 @@
-### ## Setup docker for local development(Windows)
+### Setup docker for local development(Windows)
 
 1. Install the Oracle VM VirtualBox Manager from https://www.virtualbox.org/
 2. Install server and client binaries https://docs.docker.com/engine/install/binaries/#install-server-and-client-binaries-on-windows and follow the steps from there:
